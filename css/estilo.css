@@ -1,0 +1,95 @@
+#nav{
+    width: 100%;
+    height: 120px;
+    background-color:lightskyblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#contenido{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    background-color:azure;
+    justify-content: center;
+    align-items: center; 
+}
+#hobbies{
+    h2{
+        background-color:lightskyblue;
+    }
+    background-color: azure;
+}
+#Horario{
+    h2{
+        background-color: lightskyblue;
+    }
+    background-color: azure;
+}
+img{
+    padding: 10px;
+    width: 600px;
+    height: 300px;
+    border-radius: 3pc;
+}
+p{
+    padding: 10px;
+    text-align: justify;
+    font-size: 18px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: black;
+}
+#contacto{
+    width: 100%;
+    height: 350px;
+    background-color:azure;
+
+    h2{
+        background-color: lightskyblue;
+        }
+   } 
+
+
+form{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    
+}
+#contacto label{
+    display: block;
+    margin-top: 8px;
+    font-weight: bold;
+}
+#contacto input{
+    display: block;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+}
+#footer{
+    h2{
+        background-color: rgb(3, 153, 247);
+    }
+    width: 100%;
+    height: 120px;
+    background-color:azure;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+     footer p {
+      margin: 5px 0;
+    }
+    footer a {
+      color: #ec1616;
+      text-decoration: none;
+      margin: 0 8px;
+      transition: color 0.3s;
+    }
+    footer a:hover {
+      color: #2d2820;
+    }
+
+    
+}
